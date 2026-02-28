@@ -1,0 +1,11 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/huasheng/.espressif/python_env/idf5.5_py3.11_env/bin/python -DESP_PLATFORM=1 -DIDF_TARGET=esp32s3 -DCCACHE_ENABLE=0 /Users/huasheng/AI-project/codeAgent/xiaozhi-esp32
+CMake Error at /Users/huasheng/esp/esp-idf/tools/cmake/build.cmake:629 (message):
+  ERROR:
+  /var/folders/fy/yn3zynzj1sv88s_rqnsvqrhw0000gn/T/tmpt3vqqbx4/component.zip
+  is not a zip file
+
+Call Stack (most recent call first):
+  /Users/huasheng/esp/esp-idf/tools/cmake/project.cmake:740 (idf_build_process)
+  CMakeLists.txt:13 (project)
+
+
